@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodBridge</title>
+    <link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+</head>
+
+<body>
+    <h1>Welcome to FoodBridge</h1>
+    <h2>Share Food, Spread Hope!</h2>
+    <div>
+        <a href="#donate">
+            <button>Donate Food</button>
+        </a>
+        <a href="/available">
+            <button>Find Food</button>
+        </a>
+    </div>
+    <p>FoodBridge connects people who have extra food with people who need food.</p>
+    <h3>Our Mission</h3>
+    <section id="donate">
+        <h2>Donate Your Extra Food</h2>
+        <p>Have extra food?Share it with someone in need!</p>
+        <form action="/donate" method="POST">
+            <input type="text" name="donor" placeholder="Your Name" required>
+            <br><br>
+            <input type="text" name="food" placeholder="Food Name" required>
+            <br><br>
+            <input type="number" name="quantity" placeholder="Quantity(in plates)" required>
+            <br><br>
+            <input type="text" name="location" placeholder="Your Location" required>
+            <br><br>
+            <button type="submit">Submit Donation</button>
+        </form>
+    </section>
+    <section id="available">
+        <h2>Find Available Food</h2>
+        <p>Explore food donations available near you.</p>
+        <form action="/available" method="GET">
+            <input type="text" name="Search" placeholder="search food or city..">
+            <button type="submit">search</button>
+        </form>
+    </section>
+    <p> Our mission is to reduce food waste and help needy people.</p>
+    <section id="about">
+        <h2>About FoodBridge</h2>
+        <p>FoodBridge is a food donation platform that connects food donors with needy people.
+            Our aim is to reduce food waste and spread happiness through food sharing.
+        </p>
+    </section>
+    <section id="how">
+        <h2>How it works</h2>
+        <h3>1. Donate Food</h3>
+        <p>Enter your food details in the donation form.</p>
+        <h3>2. Find Food</h3>
+        <p>Explore available food donations.</p>
+        <h3>3. Share Happiness</h3>
+        <p>Help people by sharing extra food.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions or want to help us?</p>
+        <p>We are always happy to connect with you!</p>
+        <h3>FoodBridge Team</h3>
+        <p>Our Mission: Share food , Spread hope!</p>
+        <a href="/">Back to Home</a>
+    </section>
+</body>
+</html>

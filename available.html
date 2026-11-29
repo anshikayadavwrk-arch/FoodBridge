@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Available Food - FoodBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static' , filename='style.css') }}">
+</head>
+<body>
+    <h1>Available Food</h1>
+    <h2 style="color: green;">Fresh food donations</h2>
+    <form action="/available" method="GET">
+        <input type ="text" name="location" placeholder="Enter your city">
+        <button type="submit">search</button>
+    </form>
+    {% for donation in donations%}
+    <div class="donation-card"
+    style="background-color: #dff3e5;
+    border: 2px solid #176b45;
+    margin: 20px auto;
+    padding: 25px;
+    width: 70%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+    <h2 style="color: #176b45;">{{ donation[2] }}</h2>
+    <p><b>Donor:</b>{{ donation[1] }}</p>
+    <p><b>Quantity:</b>{{ donation[3] }}</p>
+    <p><b>Location:</b>{{ donation[4] }}</p>
+    <a href="//{{ donation[0] }}">
+        <button type="button">Delete</button>
+    </a>
+    </div>
+    {% else %}
+    <p>No food donations available yet.</p>
+    {% endfor %}
+</body>
+</html>
