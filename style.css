@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f8f3;
+    color: #23412f;
+    text-align: center;
+}
+h1 {
+    background-color: #176b45;
+    color: white;
+    padding: 30px;
+    margin: 0;
+}
+h2{
+    color: #176b45;
+    margin-top: 35px;
+}
+h3{
+    color: #218653;
+}
+p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px;
+
+}
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+input {
+    padding: 12px;
+    width: 250px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    background-color: #176b45;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+form {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+button:hover {
+    background-color: #145a32;
+    transform: scale(1.05);
+}
+section{
+    margin-bottom: 25px;
+}
+input:focus{
+    outline: 2px solid #176b45;
+}
+section:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.donation card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    text-align: left;
+    border-left: 5ox solid #176b45;
+}
+.donation card h3 {
+    color: #176b45;
+    margin-bottom: 10px;
+}
